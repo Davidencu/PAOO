@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/Davidencu/poli/4/PAOO/Lucrarea7/build/cmake_install.cmake",
+		"/home/Davidencu/poli/4/PAOO/Lucrarea7/build/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
